@@ -1,0 +1,62 @@
+
+@use "./../abstract";
+
+
+.main-footer{
+    & .footer-widget-area{
+        padding: 100px 0;
+        @include respond(lg){
+            padding: 60px 0;
+        }
+    }
+    & .footer-widget{
+        & .widget-title{
+            color: $white-color;
+            font-size: 24px;
+            font-weight: 600;      
+            margin-bottom: 15px;      
+        }
+        & .social-box{
+            display: inline-flex;
+            align-items: center;
+            gap: 20px;
+            & a{
+                color: $white-color;
+                font-size: 18px;
+            }
+        }
+        &.footer-about-widget{
+            & .widget-content{
+                & .footer-logo{
+                    & a{
+                        color: $white-color;
+                        font-size: 40px;
+                        font-weight: 500;
+                    }
+                }
+            }
+        }
+        &.footer-contact-widget{
+            & .widget-content{
+                & p{
+                    color: rgba(255, 255, 255, .7);
+                    font-size: 18px;
+                    margin-bottom: 20px;
+                }
+                & h5{
+                    color: $white-color;
+                    & a{
+                        text-decoration: underline;
+                    }
+                }
+            }
+        }
+    }
+    & .copyright-area{
+        padding: 30px 0 25px;
+        border-top: 1px solid rgba(255, 255, 255, .2);
+        & p{
+            color: rgba(255, 255, 255, .7);
+        }
+    }
+}

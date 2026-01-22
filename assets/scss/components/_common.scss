@@ -1,0 +1,66 @@
+
+
+/*---- 
+
+====================
+01. Base CSS
+    # Common CSS
+====================
+
+----*/ 
+
+
+@use "./../abstract";
+
+@media (min-width: 1350px) {
+    .container{
+        max-width: 1320px;
+    }
+}
+@media (min-width: 1200px) and (max-width: 1349px) {
+    .container{
+        max-width: 1200px;
+    }
+}
+#smooth-wrapper{
+    z-index: 1;
+}
+.p-r{
+    position: relative;
+}
+.form-group{
+    position: relative;
+}
+label{
+    margin-bottom: 0;
+}
+.form_control{
+    width: 100%;
+}
+/* Section Title */
+
+.sub-title{
+    font-size: 20px;
+    line-height: 1;
+    font-family: $heading-font;
+    color: $primary-color;
+    font-weight: 700;
+}
+.section-title{
+    & .sub-title{
+        margin-bottom: 13px;
+    }
+    & h2{
+        margin-bottom: 20px;
+        font-size: 100px;
+        font-weight: 600;
+        color: $white-color;
+        @include respond(xl){
+            font-size: 80px;
+        }
+        @include respond(sm){
+            font-size: 40px;
+            line-height: 1.5em;
+        }
+    }
+}

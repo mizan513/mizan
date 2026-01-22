@@ -1,0 +1,31 @@
+
+/*========================
+    Contact Section  CSS
+==========================*/
+
+.port-contact{
+    padding: 120px 0;
+    background-color: #121111;
+}
+
+.port-contact-form{
+    & .form-group{
+        border: 1px solid rgba(255, 255, 255, .3);
+        border-radius: 10px;
+        padding: 20px 30px;
+        margin-bottom: 30px;
+        & label{
+            margin-bottom: 20px;
+            font-weight: 500;
+            color: rgba(255, 255, 255, .5);
+        }
+        & .form_control{
+            background-color: transparent;
+            border: none;
+            color: rgba(255, 255, 255, .7);
+            &::placeholder{
+                color: rgba(255, 255, 255, .7);
+            }
+        }
+    }
+}

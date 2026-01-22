@@ -1,0 +1,47 @@
+
+/*----------------------------------------------------------------------------------- 
+
+Template Name: Mizan - Personal Portfolio
+URI: mizan.vercel.app
+Description: Mizan - Personal Portfolio
+Author: Themeservices
+Author URI: https://themeforest.net/user/themxoly
+Version: 1.0 
+
+
+------------------------------------------------------
+   CSS INDEX
+-----------------------------------------------------
+
+    # Components
+        # Base CSS
+        # Common CSS
+        # Preloader CSS
+        # Offcanvas CSS
+        # Animation CSS
+        # Button CSS
+    # Sections
+       # Header CSS
+       # Hero Section CSS
+       # About Section CSS
+       # Project Section CSS
+       # Contact Section CSS
+       # Footer CSS
+-------------------------------------------------------    */
+
+
+// Abstract
+
+@import "abstract";
+
+@import 'components/base';
+@import 'components/common';
+@import 'components/preloader';
+@import 'components/buttons';
+@import 'sections/header';
+@import 'sections/hero';
+@import 'sections/about';
+@import 'sections/project';
+@import 'sections/testimonial';
+@import 'sections/contact';
+@import 'sections/footer';

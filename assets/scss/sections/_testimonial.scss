@@ -1,0 +1,18 @@
+
+
+.single-testimonial-item{
+    background-color: $primary-dark;
+    padding: 40px 50px;
+    border-radius: 10px;
+    & .testimonial-content{
+        & p{
+            font-size: 20px;
+            line-height: 34px;
+            margin-bottom: 25px;
+        }
+        & h5{
+            color: $white-color;
+            letter-spacing: .1rem;
+        }
+    }
+}

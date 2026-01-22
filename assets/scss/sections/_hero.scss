@@ -1,0 +1,88 @@
+
+/*======================
+    Hero Section  CSS
+=======================*/
+
+/* Hero Section */
+
+.port-hero{
+    padding: 150px 0;
+    @include respond(lg){
+        padding: 80px 0 40px;
+    }
+    & .hero-text{
+        @include respond(md){
+            text-align: center;
+        }
+        & h1{
+            font-size: 100px;
+            font-weight: 600;
+            color: $white-color;
+            margin-bottom: 50px;
+            @include respond(lg){
+                font-size: 80px;
+            }
+            @include respond(md){
+                font-size: 50px;
+            }
+        }
+    }
+    & .hero-image{
+        & img{
+            border-radius: 300px;
+            @include respond(md){
+                width: 300px;
+                height: 450px;
+            }
+        }
+    }
+    & .hero-content{
+        padding-left: 30px;
+        margin-left: auto;
+        text-align: right;
+        @include respond(md){
+            padding-left: 0;
+            text-align: center;
+        }
+        & p{
+            font-size: 17px;
+            line-height: 30px;
+            color: $white-color;
+        }
+        & .social-box{
+            padding-top: 200px;
+            @include respond(xl){
+                padding-top: 100px;
+            }
+            @include respond(md){
+                display: flex;
+                justify-content: center;
+                gap: 20px;
+                padding-top: 30px;
+            }
+            & a{
+                display: block;
+                color: $white-color;
+            }
+        }
+    }
+}
+
+
+/* Page Banner CSS */ 
+
+.page-banner{
+    padding: 140px 0 145px;
+    & .page-content{
+        & h1{
+            font-size: 100px;
+            color: $white-color;
+            margin-bottom: 30px;
+        }
+        & p{
+            max-width: 630px;
+            margin: 0 auto;
+            color: rgba(255, 255, 255, .8);
+        }
+    }
+}
