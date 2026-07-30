@@ -298,6 +298,11 @@ label {
   text-transform: uppercase;
   z-index: 20;
 }
+@media (max-width: 575.98px) {
+  .loader-wrap .loader-wrap-heading .load-text {
+    font-size: 40px;
+  }
+}
 
 .load-text span {
   -webkit-animation: loading 1s infinite alternate;
@@ -607,12 +612,16 @@ label {
   }
 }
 .port-hero .hero-content p {
-  font-size: 17px;
+  font-size: 16px;
   line-height: 30px;
   color: var(--white-color);
 }
 .port-hero .hero-content .social-box {
   padding-top: 200px;
+  display: -webkit-inline-box;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  gap: 30px;
 }
 @media screen and (max-width: 1199.98px) {
   .port-hero .hero-content .social-box {
@@ -632,8 +641,28 @@ label {
   }
 }
 .port-hero .hero-content .social-box a {
-  display: block;
+  position: relative;
   color: var(--white-color);
+}
+.port-hero .hero-content .social-box a:after {
+  position: absolute;
+  content: "";
+  width: 0;
+  height: 1px;
+  bottom: 0;
+  right: 0;
+  background-color: var(--white-color);
+  -webkit-transition: all 0.3s;
+  transition: all 0.3s;
+}
+.port-hero .hero-content .social-box a:hover {
+  color: var(--primary-color);
+}
+.port-hero .hero-content .social-box a:hover:after {
+  width: 100%;
+  right: auto;
+  left: 0;
+  background-color: var(--primary-color);
 }
 
 /* Page Banner CSS */
@@ -663,6 +692,11 @@ label {
 
 .port-about {
   padding: 0 0 120px;
+}
+@media (max-width: 575.98px) {
+  .port-about {
+    padding-bottom: 0;
+  }
 }
 .port-about .about-content-box h2 {
   font-family: var(--body-font);
@@ -742,6 +776,10 @@ label {
   background-color: var(--primary-dark);
 }
 
+.project-item:hover .project-thumbnail img {
+  -webkit-transform: scale(1.1);
+          transform: scale(1.1);
+}
 .project-item:hover .project-thumbnail .project-overlay {
   visibility: visible;
   opacity: 1;
@@ -749,9 +787,15 @@ label {
 .project-item .project-thumbnail {
   position: relative;
   overflow: hidden;
+  border-radius: 10px;
 }
 .project-item .project-thumbnail img {
   width: 100%;
+  -webkit-transform: scale(1);
+          transform: scale(1);
+  border-radius: 10px;
+  -webkit-transition: all 0.3s;
+  transition: all 0.3s;
 }
 .project-item .project-thumbnail .project-overlay {
   position: absolute;
@@ -777,6 +821,7 @@ label {
   font-size: 20px;
   font-weight: 600;
   line-height: 30px;
+  border-radius: 10px;
   -webkit-transition: all 0.3s;
   transition: all 0.3s;
 }
@@ -786,7 +831,19 @@ label {
   }
 }
 
+/*===========================
+    Testimonial Section  CSS
+===========================*/
+.port-testimonial {
+  position: relative;
+}
+
+.testimonial-list {
+  position: relative;
+}
+
 .single-testimonial-item {
+  position: relative;
   background-color: var(--primary-dark);
   padding: 40px 50px;
   border-radius: 10px;
@@ -841,6 +898,9 @@ label {
   color: rgba(255, 255, 255, 0.7);
 }
 
+/*======================
+    Footer  CSS
+=======================*/
 .main-footer .footer-widget-area {
   padding: 100px 0;
 }

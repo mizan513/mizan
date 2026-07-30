@@ -10,6 +10,9 @@
 }
 .port-about{
     padding: 0 0 120px;
+    @include respond(sm){
+        padding-bottom: 0;
+    }
     & .about-content-box{
         & h2{
             font-family: $body-font;

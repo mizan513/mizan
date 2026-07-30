@@ -30,6 +30,9 @@
             letter-spacing: 5px;
             text-transform: uppercase;
             z-index: 20;
+            @include respond(sm){
+              font-size: 40px;
+            }
         }
     }
 }

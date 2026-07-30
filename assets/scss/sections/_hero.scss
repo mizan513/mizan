@@ -45,12 +45,14 @@
             text-align: center;
         }
         & p{
-            font-size: 17px;
+            font-size: 16px;
             line-height: 30px;
             color: $white-color;
         }
         & .social-box{
             padding-top: 200px;
+            display: inline-flex;
+            gap: 30px;
             @include respond(xl){
                 padding-top: 100px;
             }
@@ -61,8 +63,27 @@
                 padding-top: 30px;
             }
             & a{
-                display: block;
+                position: relative;
                 color: $white-color;
+                &:after{
+                    position: absolute;
+                    content: '';
+                    width: 0;
+                    height: 1px;
+                    bottom: 0;
+                    right: 0;
+                    background-color: $white-color;
+                    transition: all .3s;
+                }
+                &:hover{
+                    color: $primary-color;
+                    &:after{
+                        width: 100%;
+                        right: auto;
+                        left: 0;
+                        background-color: $primary-color;
+                    }
+                }
             }
         }
     }

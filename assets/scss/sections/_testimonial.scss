@@ -1,6 +1,15 @@
 
-
+/*===========================
+    Testimonial Section  CSS
+===========================*/
+.port-testimonial {
+    position: relative;
+}
+.testimonial-list {
+    position: relative;
+}
 .single-testimonial-item{
+    position: relative;
     background-color: $primary-dark;
     padding: 40px 50px;
     border-radius: 10px;
